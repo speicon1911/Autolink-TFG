@@ -59,7 +59,7 @@ El proyecto sigue un enfoque de desacoplamiento total entre el cliente y el serv
 
 ## 🏗️ Arquitectura
 
-AutoLink utiliza una **arquitectura desacoplada** (Frontend SPA + Backend REST API Stateless).
+AutoLink utiliza una **arquitectura desacoplada Cliente-Servidor** (Frontend SPA + Backend REST API Stateless).
 
 - **Backend:** Organizado en capas (Controller, Service, Repository, DTO, Mapper) para asegurar la escalabilidad y mantenibilidad.
 - **Frontend:** Basado en componentes *Standalone* y reactividad moderna mediante **Angular Signals**.
